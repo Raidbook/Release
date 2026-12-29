@@ -1,6 +1,6 @@
 # Raidbook privacy notice
 
-Last updated: 28 December 2026
+Last updated: 29 December 2026
 
 Raidbook is a companion app for Escape from Tarkov. It's in private testing, so you need an account that's been given access. This page explains what is stored about you and what you can do about it.
 
@@ -10,7 +10,7 @@ Raidbook is run by James Parton, in the UK. For anything about your data, write 
 
 ## What stays on your PC
 
-Your quests, level, hideout, stash, notes, scans and pictures are saved only on your own PC. Raidbook doesn't send them to us, and we can't see them. Raidbook never asks for your Tarkov login.
+Your quests, level, hideout, stash, notes, scans and pictures are saved only on your own PC. Raidbook doesn't send them to us, and we can't see them unless you choose to email us something. Raidbook never asks for your Tarkov login.
 
 ## What we store online
 
@@ -22,6 +22,14 @@ When you sign in with Google, we receive and store:
 
 You don't have to give us any of this, but you can't open Raidbook without signing in.
 
+## If you email us a report
+
+Raidbook can save a problem report on your PC. It's never sent automatically: we only get it if you email it to us.
+
+A report lists what Raidbook couldn't read or what you marked as wrong, with the Raidbook and game versions, your game's screen size, dates and recent error messages. It can include small pictures of single items cut from your game screen, but not whole screens. Raidbook takes your Windows user name out of the error messages. You can open the report and check it before you send it.
+
+When you email us, we also get your email address, your name if your email shows it, and anything else you write or attach. We use this only to fix the problem and reply to you. The legal reason is our legitimate interest in fixing Raidbook and answering the people who use it.
+
 ## Why we store it
 
 We use it to check who may open Raidbook, to keep the access list safe, and to contact you about your access. The legal reason is our legitimate interest in running a private test and keeping out people who haven't been invited.
@@ -30,7 +38,7 @@ We don't sell it, use it for advertising or build a profile of you. A person dec
 
 ## Who else handles it
 
-- **Google** signs you in, under [its own privacy policy](https://policies.google.com/privacy).
+- **Google** signs you in, under [its own privacy policy](https://policies.google.com/privacy). Our email is also with Google (Gmail), so Google stores the messages you send us and may do so outside the UK.
 - **Supabase** stores the account list for us, in London. Supabase also works from other countries, including the US and Singapore. When it handles data there, it's protected by the UK's approved contract terms for sending data abroad, which are in [its data agreement](https://supabase.com/legal/customer-resources/data-processing-addendum). Write to us if you'd like a copy.
 
 Raidbook also downloads updates from GitHub, and game information from tarkov.dev, the Escape from Tarkov wiki and pages hosted on GitHub. As with any website, they can see your IP address. Raidbook doesn't tell them who you are or send them your progress.
@@ -39,6 +47,7 @@ Raidbook also downloads updates from GitHub, and game information from tarkov.de
 
 - **While you have access:** for as long as you use Raidbook. If you haven't used it for 12 months, your account details are deleted automatically.
 - **On the waiting list, or after your access is removed:** 6 months, then they're deleted automatically.
+- **Emails and reports you send us:** up to 12 months after our last message with you, then we delete them. You can ask us to delete them sooner.
 - **When you ask us to delete it:** within one month, and usually much sooner.
 - **Technical logs at Supabase:** these are kept separately for a short time, currently about a day.
 
